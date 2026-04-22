@@ -1,0 +1,25 @@
+
+
+#main title {
+    color:antiquewhite
+}
+
+
+#main title { 
+    font-size: 20px;
+}
+.info{
+    color:brown
+}
+ul{color:crimson}
+
+li{color:blue}
+li{
+    background-color: aqua;
+    color:blue}
+
+.info{
+    background-color:cadetblue
+}
+
+li:hover{color:chartreuse}
